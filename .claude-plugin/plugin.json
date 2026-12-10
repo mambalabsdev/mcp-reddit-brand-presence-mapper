@@ -1,0 +1,48 @@
+{
+  "name": "mamba-reddit-brand-presence-mapper",
+  "displayName": "Reddit Brand Presence and Mention Monitor",
+  "version": "1.3.0",
+  "description": "MCP server for the Mamba Labs Reddit Brand Presence and Mention Monitor actor on Apify. Resolve a company domain to its subreddit and sample public mentions of the brand.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/reddit-brand-presence-mapper",
+  "repository": "https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "reddit",
+    "social-media",
+    "brand-mentions",
+    "subreddit",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/reddit-brand-presence-mapper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-reddit-brand-presence-mapper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-reddit-brand-presence-mapper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-reddit-brand-presence-mapper@1.3.0"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
