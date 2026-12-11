@@ -31,7 +31,7 @@ An MCP server that resolves a company domain to its subreddit and samples public
 
 ## What it does
 
-Give it a company domain and it returns that company's subreddit, how alive that subreddit is, and, with your own search key, a sample of how much the brand is talked about across Reddit as a whole. One flat row per company.
+Give it a company domain and it returns that company's subreddit, how alive that subreddit is and whether its posting is rising, steady, or falling, and, with your own search key, a sample of how much the brand is talked about across Reddit as a whole. One flat row per company.
 
 Read these limits before you build on it. Arctic Shift searches only inside a named subreddit, so mentions across all of Reddit need your own Serper or Brave key; without one, `mentions_status` reads `needs_search_key` and no mention event is charged. Arctic Shift is an outside archive run by an independent open source project, and it rate limits fast repeat calls: on 2026-11-12, 1 company in each of two runs of 10 read `blocked` after 5 retries. A `blocked` row charges nothing and is worth retrying.
 
@@ -95,7 +95,7 @@ Supply either `company_domain` or `handle`.
 
 ## Output
 
-The tool returns the actor's flat JSON row for the company, with 33 snake_case fields and no nested objects. `subreddit_status`, `subreddit_subscribers_status` and `mentions_status` are separate, so a blocked read is distinguishable from an empty one. `data_route` names every route that supplied data on the row (`arctic_shift`, `search_serper`, `search_brave`, `reddit_app`), and `route_note` says in plain words which route could not run and what the run used instead. See the Apify Store page for the full output schema.
+The tool returns the actor's flat JSON row for the company, with 35 snake_case fields and no nested objects. `subreddit_status`, `subreddit_subscribers_status` and `mentions_status` are separate, so a blocked read is distinguishable from an empty one. `data_route` names every route that supplied data on the row (`arctic_shift`, `search_serper`, `search_brave`, `reddit_app`), and `route_note` says in plain words which route could not run and what the run used instead. See the Apify Store page for the full output schema.
 
 ## Example output
 
