@@ -12,6 +12,8 @@
 
 An MCP server that resolves a company domain to its subreddit and samples public mentions of the brand. It wraps the Mamba Labs Reddit Brand Presence and Mention Monitor actor on Apify and returns a Clay-ready flat JSON row to any MCP client.
 
+![Reddit Brand Presence Mapper output sample](docs/screenshots/reddit-brand-presence-mapper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
