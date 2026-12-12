@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-reddit-brand-presence-mapper@1.3.0"
+        "@mambalabsdev/mcp-reddit-brand-presence-mapper@1.3.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

@@ -1,6 +1,6 @@
 {
   "name": "mcp-reddit-brand-presence-mapper",
-  "version": "1.3.0",
+  "version": "1.3.2",
   "description": "MCP server for the Mamba Labs Reddit Brand Presence and Mention Monitor actor on Apify. Resolve a company domain to its subreddit and sample public mentions of the brand.",
   "mcpServers": {
     "mcp-reddit-brand-presence-mapper": {
